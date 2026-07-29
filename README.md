@@ -3,9 +3,6 @@ This project is a collection of two different datasets constituting legal senten
 
 If you use the data and publish please let us know. We may provide a paper to cite in the neat future.
 
-## License
-All three corpora are released under the CC BY-SA 3.0 license.
-
 ## Content
 
 ### Datasets
